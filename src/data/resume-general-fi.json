@@ -1,0 +1,90 @@
+{
+  "basics": {
+    "name": "Liisa Virtanen",
+    "email": "liisa.virtanen@example.com",
+    "phone": "+358 40 2345678",
+    "location": "Turku, Suomi",
+    "summary": "Monipuolinen ammattilainen, jolla on vahvat viestintä- ja projektinhallintataidot",
+    "about": "Organisoitunut ja sopeutuvainen ammattilainen, jolla on todistettu kokemus asiakaspalvelusta, sisällöntuotannosta ja tiimityöstä. Taitava projektien hallinnassa ja tulosten toimittamisessa nopeasti muuttuvissa ympäristöissä.",
+    "profiles": [
+      { "url": "https://github.com/liisavirtanen", "label": "GitHub", "display": "github.com/liisavirtanen" },
+      { "url": "https://linkedin.com/in/liisavirtanen", "label": "LinkedIn", "display": "linkedin.com/in/liisavirtanen" },
+      { "url": "https://portfolio-liisa.com", "label": "portfolio", "display": "portfolio" }
+    ]
+  },
+  "work": [
+    {
+      "name": "ABC Yritys Oy",
+      "position": "Asiakaspalvelun edustaja",
+      "startDate": "1.2022",
+      "endDate": "Nykyään",
+      "summary": "Annoin erinomaista asiakastukea ja käsittelin yhteydenottoja ammattimaisesti. Hallinnoin asiakassuhteita, ratkaisin ongelmia ja ylläpidin korkeita tyytyväisyysarvioita.",
+      "skills": ["Asiakaspalvelu", "Viestintä", "Ongelmanratkaisu", "Organisointi"],
+      "color": "#8e44ad"
+    },
+    {
+      "name": "Markkinointitoimisto",
+      "position": "Sisällönhallinnon koordinaattori",
+      "startDate": "6.2021",
+      "endDate": "12.2021",
+      "summary": "Loin ja hallinnoin digitaalista sisältöä sosiaaliseen mediaan. Koordinoin kampanjoita, analysoin mittareita ja yhteistyö luovan tiimin kanssa.",
+      "skills": ["Sisällöntuotanto", "Sosiaalinen media", "Analytiikka", "Tiimityö"],
+      "color": "#8e44ad"
+    },
+    {
+      "name": "Vähittäiskauppa",
+      "position": "Myyjä",
+      "startDate": "1.2021",
+      "endDate": "5.2021",
+      "summary": "Asiakaspalvelu nopeasti tahtia pitävässä vähittäiskaupan ympäristössä. Kassajärjestelmien hallinta ja kaupan toimintojen ylläpito.",
+      "skills": ["Asiakaspalvelu", "Myynti", "Vähittäiskaupan toiminnot", "Ajanhallinnan"],
+      "color": "#8e44ad"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Valtion yliopisto",
+      "area": "Liiketalous",
+      "studyType": "Kandidaatin tutkinto",
+      "startDate": "2018",
+      "endDate": "2022",
+      "summary": "Tutkinnon painopiste liiketoiminnan johtamisessa ja viestinnässä."
+    },
+    {
+      "institution": "Ammattikorkeakoulu",
+      "area": "Liiketalous",
+      "studyType": "Opistotutinto",
+      "startDate": "2016",
+      "endDate": "2018",
+      "summary": "Peruskurssit liiketoiminnassa ja organisaation johtamisessa."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Viestintä",
+      "keywords": ["Asiakasviestintä", "Esittäminen", "Kirjoittaminen", "Kuuntelu"]
+    },
+    {
+      "name": "Projektinhallinta",
+      "keywords": ["Organisointi", "Suunnittelu", "Ajanhallinnan", "Dokumentointi"]
+    },
+    {
+      "name": "Digitaaliset työkalut",
+      "keywords": ["Microsoft Office", "Sosiaalinen media", "Sähköposti", "CRM-järjestelmät"]
+    },
+    {
+      "name": "Pehmeät taidot",
+      "keywords": ["Tiimityö", "Joustavuus", "Ongelmanratkaisu", "Johtajuus"]
+    }
+  ],
+  "languages": [
+    {
+      "language": "Suomi",
+      "fluency": "Äidinkieli"
+    },
+    {
+      "language": "Englanti",
+      "fluency": "Hyvä"
+    }
+  ]
+}

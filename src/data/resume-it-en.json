@@ -1,0 +1,97 @@
+{
+  "basics": {
+    "name": "John Doe",
+    "email": "john.doe@example.com",
+    "phone": "+1 (555) 123-4567",
+    "location": "San Francisco, USA",
+    "summary": "Full-stack developer with experience in web technologies",
+    "about": "Motivated software developer seeking opportunities to contribute to real-world projects and grow as part of a professional team. Experienced in building web applications with modern technologies including React, Node.js, and Express.",
+    "profiles": [
+      { "url": "https://github.com/johndoe", "label": "GitHub", "display": "github.com/johndoe" },
+      { "url": "https://linkedin.com/in/johndoe", "label": "LinkedIn", "display": "linkedin.com/in/johndoe" },
+      { "url": "https://portfolio-example.com", "label": "Portfolio", "display": "Portfolio (coming soon)" }
+    ]
+  },
+  "work": [
+    {
+      "name": "Tech Company Inc",
+      "position": "Junior Developer",
+      "startDate": "1.1.2023",
+      "endDate": "Present",
+      "summary": "Developed and maintained web applications using React and Node.js. Built responsive UI components and worked with modern development workflows (Git, NPM). Collaborated on multiple projects with cross-functional teams.",
+      "skills": ["React", "Node.js", "JavaScript", "CSS", "Git"],
+      "color": "#8e44ad"
+    },
+    {
+      "name": "Freelance Projects",
+      "position": "Web Developer",
+      "startDate": "6.2022",
+      "endDate": "12.2022",
+      "summary": "Built custom websites for small businesses. Implemented responsive designs, integrated APIs, and deployed to cloud platforms. Managed client communication and project timelines.",
+      "skills": ["HTML", "CSS", "JavaScript", "React", "Client Communication"],
+      "color": "#8e44ad"
+    },
+    {
+      "name": "Local Business",
+      "position": "Support Assistant",
+      "startDate": "1.2022",
+      "endDate": "5.2022",
+      "summary": "Provided technical support to staff and customers. Troubleshot issues, created documentation, and assisted with general IT tasks.",
+      "skills": ["Customer Support", "Troubleshooting", "Documentation"],
+      "color": "#8e44ad"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Technology",
+      "area": "Computer Science",
+      "studyType": "Bachelor of Science",
+      "startDate": "2020",
+      "endDate": "Present",
+      "summary": "Pursuing degree with focus on software development and web technologies. Completed coursework in data structures, algorithms, and full-stack development."
+    },
+    {
+      "institution": "Coding Bootcamp",
+      "area": "Web Development",
+      "studyType": "Certificate",
+      "startDate": "2021",
+      "endDate": "2022",
+      "summary": "Intensive program covering front-end and back-end development with hands-on projects.",
+      "courses": [
+        "HTML & CSS",
+        "JavaScript",
+        "React",
+        "Node.js & Express",
+        "Database Design"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": "Frontend Development",
+      "keywords": ["HTML5", "CSS3", "JavaScript", "React", "Responsive Design"]
+    },
+    {
+      "name": "Backend Development",
+      "keywords": ["Node.js", "Express.js", "REST APIs", "MySQL"]
+    },
+    {
+      "name": "Tools",
+      "keywords": ["Git", "NPM", "Visual Studio Code", "Linux"]
+    },
+    {
+      "name": "Other Skills",
+      "keywords": ["Problem-Solving", "Communication", "Teamwork"]
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "fluency": "Native"
+    },
+    {
+      "language": "Spanish",
+      "fluency": "Intermediate"
+    }
+  ]
+}

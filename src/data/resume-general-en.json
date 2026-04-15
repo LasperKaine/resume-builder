@@ -1,0 +1,90 @@
+{
+  "basics": {
+    "name": "Jane Smith",
+    "email": "jane.smith@example.com",
+    "phone": "+1 (555) 234-5678",
+    "location": "New York, USA",
+    "summary": "Versatile professional with strong communication and project management skills",
+    "about": "Organized and adaptable professional with proven experience in customer engagement, content creation, and team collaboration. Skilled at managing projects from conception to completion, building relationships, and delivering results in fast-paced environments.",
+    "profiles": [
+      { "url": "https://github.com/janesmith", "label": "GitHub", "display": "github.com/janesmith" },
+      { "url": "https://linkedin.com/in/janesmith", "label": "LinkedIn", "display": "linkedin.com/in/janesmith" },
+      { "url": "https://portfolio-jane.com", "label": "Portfolio", "display": "Portfolio" }
+    ]
+  },
+  "work": [
+    {
+      "name": "ABC Company",
+      "position": "Customer Service Representative",
+      "startDate": "1.2022",
+      "endDate": "Present",
+      "summary": "Provided excellent customer support and handled inquiries professionally. Managed client relationships, resolved issues, and maintained high satisfaction ratings.",
+      "skills": ["Customer Service", "Communication", "Problem-Solving", "Organization"],
+      "color": "#8e44ad"
+    },
+    {
+      "name": "Marketing Agency",
+      "position": "Content Coordinator",
+      "startDate": "6.2021",
+      "endDate": "12.2021",
+      "summary": "Created and managed digital content for social media. Coordinated campaigns, analyzed metrics, and collaborated with creative team.",
+      "skills": ["Content Creation", "Social Media", "Analytics", "Teamwork"],
+      "color": "#8e44ad"
+    },
+    {
+      "name": "Retail Store",
+      "position": "Sales Associate",
+      "startDate": "1.2021",
+      "endDate": "5.2021",
+      "summary": "Provided customer service in fast-paced retail environment. Managed point-of-sale systems and maintained store operations.",
+      "skills": ["Customer Service", "Sales", "Retail Operations", "Time Management"],
+      "color": "#8e44ad"
+    }
+  ],
+  "education": [
+    {
+      "institution": "State University",
+      "area": "Business Administration",
+      "studyType": "Bachelor of Arts",
+      "startDate": "2018",
+      "endDate": "2022",
+      "summary": "Completed degree with focus on business management and communications."
+    },
+    {
+      "institution": "Community College",
+      "area": "Business",
+      "studyType": "Associate Degree",
+      "startDate": "2016",
+      "endDate": "2018",
+      "summary": "Completed foundational courses in business and organizational management."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Communication",
+      "keywords": ["Customer Communication", "Presentation", "Writing", "Listening"]
+    },
+    {
+      "name": "Project Management",
+      "keywords": ["Organization", "Planning", "Time Management", "Documentation"]
+    },
+    {
+      "name": "Digital Tools",
+      "keywords": ["Microsoft Office", "Social Media", "Email", "CRM Systems"]
+    },
+    {
+      "name": "Soft Skills",
+      "keywords": ["Teamwork", "Adaptability", "Problem-Solving", "Leadership"]
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "fluency": "Native"
+    },
+    {
+      "language": "French",
+      "fluency": "Basic"
+    }
+  ]
+}

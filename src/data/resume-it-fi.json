@@ -1,0 +1,97 @@
+{
+  "basics": {
+    "name": "Janne Malinen",
+    "email": "janne.malinen@example.com",
+    "phone": "+358 40 1234567",
+    "location": "Helsinki, Suomi",
+    "summary": "Full-stack-kehittäjä, jolla on kokemusta verkkosovelluksista",
+    "about": "Motivoitunut ohjelmistokehittäjä hakee mahdollisuutta osallistua todellisiin projekteihin ja kehittyä ammatillisesti. Kokemusta verkkosovelluksista React, Node.js ja Express-teknologioilla.",
+    "profiles": [
+      { "url": "https://github.com/jannemalinen", "label": "GitHub", "display": "github.com/jannemalinen" },
+      { "url": "https://linkedin.com/in/jannemalinen", "label": "LinkedIn", "display": "linkedin.com/in/jannemalinen" },
+      { "url": "https://portfolio-example.com", "label": "Portfolio", "display": "portfolio (tulossa pian)" }
+    ]
+  },
+  "work": [
+    {
+      "name": "Tech Company Oy",
+      "position": "Junior-kehittäjä",
+      "startDate": "1.1.2023",
+      "endDate": "Nykyään",
+      "summary": "Kehitän ja ylläpidän verkkosovelluksia käyttäen React ja Node.js-teknologioita. Rakensin responsiivisia UI-komponentteja ja työskentelen modernissa kehitysympäristössä (Git, NPM). Yhteistyö monissa projekteissa tiimien kanssa.",
+      "skills": ["React", "Node.js", "JavaScript", "CSS", "Git"],
+      "color": "#8e44ad"
+    },
+    {
+      "name": "Freelance-projektit",
+      "position": "Verkkokehittäjä",
+      "startDate": "6.2022",
+      "endDate": "12.2022",
+      "summary": "Rakensin verkkosivustoja pienille yrityksille. Toteutin responsiivisia designeja, integoin API:a ja julkaisin pilvipalveluihin. Asiakasviestintä ja projektin aikataulu.",
+      "skills": ["HTML", "CSS", "JavaScript", "React", "Asiakasviestintä"],
+      "color": "#8e44ad"
+    },
+    {
+      "name": "Paikallinen yritys",
+      "position": "Tuen assistentti",
+      "startDate": "1.2022",
+      "endDate": "5.2022",
+      "summary": "Annoin teknistä tukea henkilökunnalle ja asiakkaille. Ratkaisin ongelmia, loin dokumentaatiota ja avustin IT-tehtävissä.",
+      "skills": ["Asiakastuki", "Vianmääritys", "Dokumentointi"],
+      "color": "#8e44ad"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Teknillinen yliopisto",
+      "area": "Tietojenkäsittelytiede",
+      "studyType": "Kandidaatin tutkinto",
+      "startDate": "2020",
+      "endDate": "Nykyään",
+      "summary": "Opiskelen ohjelmistokehitystä ja verkkoteknologioita. Suoritin kursseja tietorakenteista, algoritmeista ja full-stack-kehityksestä."
+    },
+    {
+      "institution": "Koodauskoulu",
+      "area": "Verkkokehitys",
+      "studyType": "Sertifikaatti",
+      "startDate": "2021",
+      "endDate": "2022",
+      "summary": "Intensiivinen ohjelma frontend- ja backend-kehityksestä käytännön projektien kanssa.",
+      "courses": [
+        "HTML & CSS",
+        "JavaScript",
+        "React",
+        "Node.js & Express",
+        "Tietokantasuunnittelu"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": "Frontend-kehitys",
+      "keywords": ["HTML5", "CSS3", "JavaScript", "React", "Responsiivinen design"]
+    },
+    {
+      "name": "Backend-kehitys",
+      "keywords": ["Node.js", "Express.js", "REST API:t", "MySQL"]
+    },
+    {
+      "name": "Työkalut",
+      "keywords": ["Git", "NPM", "Visual Studio Code", "Linux"]
+    },
+    {
+      "name": "Muut taidot",
+      "keywords": ["Ongelmanratkaisu", "Viestintä", "Tiimityö"]
+    }
+  ],
+  "languages": [
+    {
+      "language": "Suomi",
+      "fluency": "Äidinkieli"
+    },
+    {
+      "language": "Englanti",
+      "fluency": "Hyvä"
+    }
+  ]
+}
